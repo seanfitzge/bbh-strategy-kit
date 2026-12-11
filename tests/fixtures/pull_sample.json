@@ -1,0 +1,35 @@
+{
+  "schema": "pull/2.0",
+  "_note": "SYNTHETIC TEST DATA for tools/selftest.py, modeled on the Nuveen / Schroders test pull. Every URL and quote is invented. Never use as a real pull.",
+  "slug": "test-pull",
+  "topic": "Nuveen / Schroders",
+  "start": "2026-11-03",
+  "end": "2026-11-17",
+  "search_terms": ["Nuveen", "Schroders"],
+  "queries": [
+    {"engine": "google", "query": "\"Schroders\" after:2026-11-02 before:2026-11-18", "pages_read": 3, "results_seen": 30, "read_at_et": "10:02"},
+    {"engine": "site-search", "site": "fundfire.com", "query": "Nuveen", "pages_read": 1, "results_seen": 10, "read_at_et": "10:09"}
+  ],
+  "entries": [
+    {"id": "E1", "source": "Schroders", "title": "Schroders agrees sale of Benchmark Capital stake", "url": "https://www.schroders.com/en/media/TEST-0001", "date": "2026-11-12", "publisher": "original", "opened": true,
+     "quotes": ["Schroders has agreed to sell its stake in Benchmark Capital to a consortium of management and outside investors.", "The transaction is expected to complete in the first quarter of 2027, subject to regulatory approval."]},
+    {"id": "E2", "source": "Backbase", "title": "Schroders Wealth Management selects Backbase for client platform", "url": "https://www.backbase.com/news/TEST-0002", "date": "2026-11-10", "publisher": "original", "opened": true,
+     "quotes": ["Schroders Wealth Management has selected Backbase to rebuild its client-facing digital platform."]},
+    {"id": "E3", "source": "EuropaWire", "title": "Nuveen Real Estate sells Lincolnwood senior living community", "url": "https://news.europawire.eu/TEST-0003", "date": "2026-11-06", "publisher": "syndicated", "opened": true,
+     "quotes": ["Nuveen Real Estate has completed the sale of the Lincolnwood senior living community in Illinois.", "The property was acquired in 2019 as part of the firm's healthcare real estate strategy.", "Terms of the sale were not disclosed."]},
+    {"id": "E4", "source": "Pensions & Investments", "title": "Nuveen launches private credit interval fund", "url": "https://www.pionline.com/TEST-0004", "date": "2026-11-20", "publisher": "original", "opened": true,
+     "quotes": ["Nuveen launched a private credit interval fund aimed at wealth clients."]},
+    {"id": "E5", "source": "BBH Insights", "title": "Custody trends for Nuveen-style platforms", "url": "https://www.bbh.com/TEST-0005", "date": "2026-11-09", "publisher": "original", "opened": true,
+     "quotes": ["This is a test entry that must be removed because BBH is never a source."]},
+    {"id": "E6", "source": "FundFire", "title": "Schroders Capital closes infrastructure fund above target", "url": "https://www.fundfire.com/c/TEST-0006", "date": "2026-11-08", "publisher": "original", "opened": true,
+     "quotes": ["Schroders Capital closed its latest infrastructure fund above its target.", "The fund drew commitments from pension plans in the US and Europe.", "It is the firm's largest infrastructure vehicle to date.", "A fourth quote that breaks the 1-3 rule."]}
+  ],
+  "left_out": [
+    {"title": "Schroders launches tender offer for outstanding shares", "url": "https://www.example-news.com/TEST-0007", "source": "Example News", "date": "2026-11-14", "reason": "OUT_OF_SCOPE: judged not mainly about Schroders as a business"},
+    {"title": "Schroders research note: Asia equity outlook", "url": "https://www.schroders.com/en/insights/TEST-0008", "source": "Schroders", "date": "2026-11-05", "reason": "OUT_OF_SCOPE: research note"}
+  ],
+  "couldnt_open": [
+    {"title": "Nuveen Green Capital C-PACE financing", "url": "https://www.example-cre.com/TEST-0009", "source": "Example CRE", "why": "Page did not load after two tries"}
+  ],
+  "gaps": []
+}

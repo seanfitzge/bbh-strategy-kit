@@ -1,0 +1,21 @@
+{
+  "schema": "dnb-run-b/3.0",
+  "_note": "SYNTHETIC TEST DATA for tools/selftest.py, modeled on the Dec. 3, 2026 Run B. Never use for a real DNB.",
+  "edition_date": "2026-12-03",
+  "instruments": {
+    "futures": {"url": "https://tradingeconomics.com/united-states/stock-market", "read_at_et": "07:42", "stats_sentence": "US stock futures fell to 7315 points on December 3, 2026, losing 1.16% from the previous session.", "change": "-1.16"},
+    "yields": {"url": "https://tradingeconomics.com/united-states/government-bond-yield", "read_at_et": "07:42", "stats_sentence": "The yield on the US 10-year note eased to 5.01% on December 3, 2026, down 0.05 pp.", "change_pp": "-0.05", "level": "5.01"},
+    "dollar": {"url": "https://tradingeconomics.com/united-states/currency", "read_at_et": "07:43", "stats_sentence": "The dollar index rose to 104.89 on December 3, 2026, up 0.05% from the previous session.", "change": "0.05", "level": "104.89"},
+    "crude": {"url": "https://tradingeconomics.com/commodity/crude-oil", "read_at_et": "07:43", "stats_sentence": "Crude oil fell to 85.16 USD/Bbl on December 3, 2026, down 2.11% from the previous day.", "change": "-2.11", "level": "85.16",
+              "summary_sentence": "WTI crude futures fell around 1.5% to $85.16 per barrel on Thursday, retreating after a two-session rally that had lifted prices by approximately 5.6% to their highest levels since mid-November.",
+              "clause": ", retreating after a two-session rally that had lifted prices by approximately 5.6% to their highest levels since mid-November."},
+    "gold": {"url": "https://tradingeconomics.com/commodity/gold", "read_at_et": "07:44", "stats_sentence": "Gold rose to 3753.50 USD/t.oz on December 3, 2026, up 2.54% from the previous day.", "change": "2.54", "level": "3753.50"}
+  },
+  "calendar": {"url": "https://tradingeconomics.com/united-states/calendar", "status": "read", "timezone_shown": "UTC-5", "read_at_et": "07:45",
+    "events": [
+      {"name": "Initial jobless claims", "time_et": "8:30 am", "date": "2026-12-03", "link": "https://tradingeconomics.com/united-states/jobless-claims", "calendar_label": "Initial Jobless Claims"},
+      {"name": "ISM services PMI", "time_et": "10:00 am", "date": "2026-12-03", "link": "https://tradingeconomics.com/united-states/non-manufacturing-pmi", "calendar_label": "ISM Services PMI"}
+    ]},
+  "gaps": [],
+  "notes": "Synthetic fixture."
+}

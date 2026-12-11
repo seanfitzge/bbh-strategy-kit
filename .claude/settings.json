@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/dnb.py *)",
+      "Bash(python3 tools/pull.py *)",
+      "Bash(python3 tools/selftest.py)",
+      "Bash(python3 tools/selftest.py *)",
+      "Bash(python3 --version)",
+      "Bash(open runs/*)",
+      "Edit(/runs/**)"
+    ],
+    "ask": [
+      "Edit(/playbook/**)",
+      "Edit(/tools/**)"
+    ],
+    "deny": [
+      "WebSearch",
+      "WebFetch",
+      "Bash(curl *)",
+      "Bash(wget *)"
+    ]
+  },
+  "env": {
+    "CLAUDE_CODE_FORK_SUBAGENT": "0"
+  }
+}
